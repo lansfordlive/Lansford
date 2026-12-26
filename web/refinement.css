@@ -1,0 +1,49 @@
+:root{--ribbed-banner:url('/assets/lansford-ribbed-banner.webp')}
+.home-experience{background:radial-gradient(ellipse at 78% 9%,#21435924,transparent 35%),#0c1924}
+.home-experience .hero:before,.flow-story-stage:before{content:"";position:absolute;inset:0 0 0 37%;z-index:-1;pointer-events:none;background:var(--ribbed-banner) 65% center/cover no-repeat;opacity:.27;mask-image:linear-gradient(90deg,transparent,#0009 35%,#000 100%);-webkit-mask-image:linear-gradient(90deg,transparent,#0009 35%,#000 100%)}
+.home-experience .hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0c192466,transparent 60%,#0c1924);pointer-events:none}
+.home-experience .hero-journey{isolation:isolate}.home-experience .hero{isolation:isolate}
+.continuity-scene .sculpture-fallback{transform:perspective(850px) translate3d(var(--pointer-x,0px),calc(var(--drift,0px) + var(--pointer-y,0px)),0) rotateX(var(--pointer-rx,0deg)) rotateY(var(--pointer-ry,0deg)) rotate(-6deg);transform-origin:50% 50%;will-change:transform}
+.brand-announcements{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:25px 7%;border-top:1px solid #b8d8ef20;gap:20px;background:#0b1823}
+.brand-announcements a{font-size:12px;color:#b9cbd8;letter-spacing:.02em}.brand-announcements a:hover{color:#f1f8ff}
+.ca-coming{display:inline-flex;gap:12px;align-items:center}.ca-coming:before{content:"";width:19px;height:1px;background:#b6d3e6}
+.flow-story{position:relative;height:280svh;z-index:3;border-bottom:1px solid #ffffff18}
+.flow-story-stage{position:sticky;top:89px;min-height:620px;height:calc(100svh - 89px);isolation:isolate;overflow:clip}
+.flow-story-stage:before{opacity:.13;inset:0 0 0 50%}
+.flow-story-copy{position:absolute;left:7%;top:50%;transform:translateY(-50%);width:40%;max-width:580px;z-index:3}
+.flow-step-controls{display:flex;align-items:center;gap:34px;position:relative;margin:30px 0 35px;padding-bottom:17px;width:245px}
+.flow-step-button{font-size:13px;color:#657f93;padding:8px 12px 8px 0;position:relative;transition:color .3s;min-width:42px;text-align:left}
+.flow-step-button[aria-current="step"]{color:#e4f3ff}
+.flow-step-track{position:absolute;bottom:0;left:0;right:0;height:1px;background:#bdd8ea20}.flow-step-track:after{content:"";position:absolute;width:33.333%;height:1px;background:#d4eafa;left:calc(var(--step-progress,0)*66.667%)}
+.flow-step-window{position:relative;overflow:clip;height:350px}
+.flow-step-panel{position:absolute;inset:0;will-change:opacity,transform;display:flex;flex-direction:column;align-items:start}
+.flow-step-panel:not(:first-child){opacity:0;visibility:hidden}
+.flow-step-label{font-size:10px;letter-spacing:.13em;color:#879fb1}
+.flow-step-panel h2{font-size:clamp(38px,4.2vw,68px);line-height:1.08;margin:22px 0 20px;letter-spacing:-.05em;font-weight:450;max-width:540px}
+.flow-step-panel p{font-size:16px;line-height:1.8;max-width:415px}.flow-step-panel .text-link{margin-top:30px;font-size:13px}
+.workflow-scroll-note{display:flex;align-items:center;gap:18px;color:#718da1;font-size:10px;letter-spacing:.04em;margin-top:25px}
+.workflow-scene{position:absolute;left:50%;top:12%;width:50%;height:76%}
+.card-interaction{position:relative;perspective:1100px;--card-x:0deg;--card-y:0deg;--shine-x:50%;--shine-y:25%}
+.card-idle{animation:lansford-card-float 7s ease-in-out infinite;transform-style:preserve-3d;will-change:transform}
+.card-scene .card-interaction .metal-card{transform:perspective(1100px) rotateX(calc(8deg + var(--card-x))) rotateY(calc(-10deg + var(--card-y))) rotateZ(-7deg);transition:transform .22s ease-out;will-change:transform;isolation:isolate}
+.card-scene .metal-card:before{content:"";position:absolute;inset:0;background:var(--ribbed-banner) center/cover;opacity:.16;mix-blend-mode:multiply;z-index:-1}
+.card-scene .metal-card .card-shine{background:radial-gradient(circle at var(--shine-x) var(--shine-y),#ffffff95,transparent 50%),linear-gradient(110deg,transparent 20%,#fff3 35%,transparent 60%);opacity:.65;transition:background .2s}
+footer:before{content:"";position:absolute;inset:0;z-index:-2;background:var(--ribbed-banner) center/cover;opacity:.055;pointer-events:none}
+@keyframes lansford-card-float{0%,100%{transform:translate3d(0,0,0) rotateZ(-1deg)}50%{transform:translate3d(0,-16px,0) rotateZ(1deg)}}
+@media(min-width:1700px){.flow-step-window{height:395px}.flow-story-copy{max-width:650px}.flow-step-panel h2{font-size:72px}}
+@media(max-width:1100px) and (min-width:761px){.flow-story-copy{left:6%;width:43%}.flow-step-window{height:380px}.flow-step-panel h2{font-size:45px}.flow-step-panel p{font-size:15px}}
+@media(max-width:760px){
+ .home-experience .hero:before{inset:30% 0 0 0;opacity:.20;mask-image:linear-gradient(180deg,transparent,#000);-webkit-mask-image:linear-gradient(180deg,transparent,#000)}
+ .brand-announcements{padding:22px 7%;gap:15px}.brand-announcements a{font-size:10px}
+ .flow-story{height:270svh}.flow-story-stage{top:72px;min-height:800px;height:calc(100svh - 72px)}
+ .flow-story-copy{top:35px;left:7%;width:86%;max-width:none;transform:none}.flow-step-controls{margin:20px 0 25px;gap:25px;width:210px}
+ .flow-step-window{height:340px}.flow-step-panel h2{font-size:41px;margin:18px 0;max-width:365px}.flow-step-panel p{font-size:14px;max-width:350px}.flow-step-panel .text-link{font-size:12px;margin-top:23px}.workflow-scroll-note{font-size:9px;margin-top:12px}
+ .workflow-scene{left:5%;width:90%;top:auto;bottom:20px;height:300px}.flow-story-stage:before{inset:50% 0 0;opacity:.12}
+ .card-idle{animation-duration:8s}
+}
+@media(max-width:380px){.flow-story-stage{min-height:840px}.flow-step-panel h2{font-size:37px}.flow-step-window{height:360px}}
+@media(prefers-reduced-motion:reduce){
+ .flow-story{height:auto}.flow-story-stage{height:auto;min-height:0;position:relative;top:0;padding:80px 7%}.flow-story-copy{position:relative;inset:auto;transform:none;width:100%;max-width:680px}.flow-step-controls,.workflow-scroll-note{display:none}.flow-step-window{height:auto;overflow:visible}
+ .flow-step-panel,.flow-step-panel:not(:first-child){position:relative;opacity:1!important;visibility:visible!important;transform:none!important;margin-top:45px}
+ .flow-story-stage:before{display:none}.card-idle{animation:none;transform:none}.card-scene .card-interaction .metal-card{transform:perspective(1100px) rotateX(4deg) rotateY(-7deg) rotateZ(-5deg);transition:none}.continuity-scene .sculpture-fallback{transform:none;will-change:auto}
+}

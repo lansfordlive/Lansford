@@ -1,0 +1,62 @@
+[
+  {
+    "version": "1.9.0",
+    "title": "Video, voice and 3D in AI Studio",
+    "text": "AI Studio has three new tools, each with one fixed price from your credits. They are built and tested without a paid provider, and each opens after its first real paid result has been checked."
+  },
+  {
+    "version": "1.8.5 – 1.8.6",
+    "title": "Vault yield can now become credits",
+    "text": "Deposit USDG into one vault, convert the yield it earns and use it for AI. It is a beta with a small limit per deposit, and the contracts have not been audited. The first real conversion and withdrawal are linked on the Proof page."
+  },
+  {
+    "version": "1.8.0 – 1.8.4",
+    "title": "Getting yield, images and GPUs ready",
+    "text": "Yield contracts can be rehearsed on a private copy of mainnet, and GPU bills settle by themselves. Each feature opens only after its real test."
+  },
+  {
+    "version": "1.7.0 – 1.7.4",
+    "title": "How it works, in six steps",
+    "text": "The homepage shows the flow from comparing vaults to checking every charge, and which steps are open today. AI vault explanations are easier to find."
+  },
+  {
+    "version": "1.5.0 – 1.6.2",
+    "title": "A new hero",
+    "text": "An orb made of shards with a prismatic rim. It bursts as you scroll and gathers again as a ring in the next section."
+  },
+  {
+    "version": "1.4.0 – 1.4.2",
+    "title": "Test first, then open",
+    "text": "Credits return at once when an AI provider refuses a request, and every closed feature now has a real test it must pass before it opens. AI vault explanations are the first to open, as a beta."
+  },
+  {
+    "version": "1.3.0 – 1.3.3",
+    "title": "Sign in, then set a limit",
+    "text": "A three-step wallet sign-in, a My account menu, an interactive Agent Card example and new homepage illustrations."
+  },
+  {
+    "version": "1.2.0",
+    "title": "A clearer workspace",
+    "text": "New layout for Vaults, AI Studio, Agents, Compute and My account, a background that responds to the pointer, and a lighter hero scroll."
+  },
+  {
+    "version": "1.1.0 – 1.1.1",
+    "title": "See the vault before the yield",
+    "text": "The vault table now shows how much could be withdrawn. Select up to three vaults to compare collateral, exit terms and fee rules, with a plain-language breakdown. The yield contracts were reworked for Morpho Vault V2 and are still not deployed."
+  },
+  {
+    "version": "1.0.9",
+    "title": "Clearer AI pricing",
+    "text": "Published minimum charges and price caps for AI chat. Chat is not open yet."
+  },
+  {
+    "version": "1.0.4 – 1.0.8",
+    "title": "Homepage and Agent Card motion",
+    "text": "A scroll-driven homepage, the horizontal workflow, a floating Agent Card, and reduced-motion support throughout."
+  },
+  {
+    "version": "1.0.0",
+    "title": "First release",
+    "text": "Vault discovery, wallet sign-in and the workspace structure for credits, AI, agents and compute."
+  }
+]

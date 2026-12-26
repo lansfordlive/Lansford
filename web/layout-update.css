@@ -1,0 +1,59 @@
+:root{--site-header-height:110px}
+html{scroll-padding-top:calc(var(--site-header-height) + 12px)}
+.header{height:var(--site-header-height);gap:28px;overflow:visible}
+.header-nav-stack{display:flex;flex-direction:column;align-items:center;gap:12px;margin:auto;min-width:0}
+.header .header-nav-stack nav{margin:0;gap:25px}
+.header-ca{font-size:10px;color:#9fb9cc;letter-spacing:.03em;line-height:1.2}
+.header-ca:hover{color:#f0f7fc}.header-x{display:inline-flex;align-items:center;justify-content:center;min-width:28px;min-height:36px;font-size:20px;color:#dae7ef}
+.header-actions{gap:14px;flex-shrink:0}
+.home-experience .hero-journey .hero,.horizontal-workflow .flow-story-stage{top:var(--site-header-height);height:calc(100svh - var(--site-header-height))}
+.home-experience .flow-intro{min-height:620px;gap:35px;grid-template-columns:1fr 1.1fr}
+.home-experience .flow-scene{width:137%;height:640px;margin-left:-13%;max-width:none}
+.continuity-scene .sculpture-fallback{transform:perspective(850px) translate3d(var(--pointer-x,0px),calc(var(--drift,0px) + var(--pointer-y,0px)),0) rotateX(var(--pointer-rx,0deg)) rotateY(var(--pointer-ry,0deg)) rotate(calc(-6deg + var(--scroll-roll,0deg))) scale(var(--scroll-scale,1))}
+.fallback-orbits{transform:rotate(var(--orbit-turn,0deg));transform-origin:350px 350px}
+.horizontal-workflow{height:280svh}
+.horizontal-workflow .flow-story-stage{min-height:650px;display:flex;align-items:center}
+.horizontal-workflow .flow-story-copy{position:relative;left:auto;top:auto;transform:none;width:100%;max-width:none;padding:45px 0;z-index:3}
+.workflow-heading{padding:0 7%;margin-bottom:28px;min-height:108px;display:flex;flex-direction:column;justify-content:center}
+.horizontal-workflow .flow-step-controls{margin:25px 0 0;width:245px}
+.horizontal-workflow .flow-step-window{overflow:clip;height:auto;padding:20px 7% 36px;position:relative;width:100%}
+.flow-horizontal-track{display:flex;gap:30px;width:max-content;will-change:transform;align-items:stretch}
+.horizontal-workflow .flow-step-panel,.horizontal-workflow .flow-step-panel:not(:first-child){position:relative;inset:auto;width:min(66vw,800px);min-height:345px;padding:36px 40px;display:flex;opacity:1;visibility:visible;transform:none;flex:0 0 auto;border:1px solid #a8c5d132;border-radius:10px;background:linear-gradient(130deg,#183042e8,#0b1824f2);box-shadow:inset 0 1px #c5dced08;transition:border-color .45s,box-shadow .45s;pointer-events:auto}
+.horizontal-workflow .flow-step-panel.is-current{border-color:#c3ddec88;box-shadow:0 20px 55px #0003,inset 0 1px #c5dced30}
+.horizontal-workflow .flow-step-panel h2{font-size:clamp(33px,3.3vw,55px);max-width:630px;margin:22px 0}
+.horizontal-workflow .flow-step-panel p{font-size:16px;line-height:1.85;max-width:560px}
+.horizontal-workflow .flow-step-panel .text-link{margin-top:auto;padding-top:27px}
+.horizontal-workflow .workflow-scene{left:auto;right:6%;top:2%;width:280px;height:190px;bottom:auto}
+.card-brand-logo{position:absolute;right:30px;top:75px;width:94px;height:94px;border-radius:12px;object-fit:cover;box-shadow:0 1px 5px #0b1b2c38}
+@media(max-width:1150px) and (min-width:761px){.header{padding-left:3.5%;padding-right:3.5%;gap:20px}.header .header-nav-stack nav{gap:18px}.header .header-nav-stack nav a{font-size:11px}.header .brand .wordmark{font-size:23px}.header-actions{gap:10px}.home-experience .flow-scene{height:560px}.card-brand-logo{width:78px;height:78px;right:25px;top:70px}}
+@media(max-width:760px){
+ :root{--site-header-height:100px}.header{padding:10px 6% 32px;gap:14px}.header-actions{gap:10px}.header-x{font-size:18px;min-width:22px;min-height:32px}.header .wallet-button{font-size:10px}.header-cta{font-size:10px;padding:8px 10px}
+ .header-nav-stack{position:absolute;left:0;top:100%;right:0;display:block;margin:0;background:#12212d;z-index:12}
+ .header .header-nav-stack nav{position:static;padding:25px 7%;gap:22px;display:none;margin:0}
+ .header .header-nav-stack nav.mobile-open{display:flex}.header .header-nav-stack nav a{font-size:14px}
+ .header-ca{position:absolute;top:-23px;left:50%;transform:translateX(-50%);font-size:9px;white-space:nowrap}
+ .header-nav-stack:has(nav.mobile-open) .header-ca{position:relative;display:block;top:auto;left:auto;transform:none;text-align:center;padding:0 7% 22px}
+ .home-experience .flow-intro{grid-template-columns:1fr;min-height:0;gap:0}.home-experience .flow-scene{height:420px;width:120%;margin-left:-10%}
+ .horizontal-workflow{height:250svh}.horizontal-workflow .flow-story-stage{min-height:680px}.horizontal-workflow .flow-story-copy{padding:35px 0;top:auto;left:auto;width:100%}.workflow-heading{min-height:100px;margin-bottom:25px;padding-right:35%}
+ .horizontal-workflow .flow-step-controls{width:190px;gap:20px}.horizontal-workflow .workflow-scene{width:170px;height:150px;top:5%;right:-3%;left:auto}
+ .horizontal-workflow .flow-step-window{padding:10px 7% 30px;height:auto}.flow-horizontal-track{gap:18px}.horizontal-workflow .flow-step-panel,.horizontal-workflow .flow-step-panel:not(:first-child){width:86vw;padding:28px 25px;min-height:370px}
+ .horizontal-workflow .flow-step-panel h2{font-size:35px}.horizontal-workflow .flow-step-panel p{font-size:14px}.card-brand-logo{top:58px;right:25px;width:75px;height:75px}
+}
+@media(max-width:380px){.header .brand img{width:25px;height:25px}.header .brand .wordmark{font-size:19px}.header .brand{gap:5px}.header-actions{gap:7px}.header .wallet-button svg{display:none}.header .header-cta{font-size:9px;padding:7px 9px}.header .header-cta svg{display:none}.horizontal-workflow .flow-step-panel h2{font-size:32px}}
+@media(prefers-reduced-motion:reduce){
+ .continuity-scene .sculpture-fallback,.fallback-orbits{transform:none}.home-experience .flow-intro{min-height:0}.horizontal-workflow{height:auto}.horizontal-workflow .flow-story-stage{position:relative;top:0;display:block;height:auto;min-height:0;padding:70px 0}
+ .horizontal-workflow .flow-story-copy{padding:0}.horizontal-workflow .flow-step-controls{display:none}.workflow-heading{min-height:0;margin-bottom:25px}.horizontal-workflow .flow-step-window{overflow:visible}.flow-horizontal-track{display:flex;flex-direction:column;transform:none!important;width:100%;will-change:auto}
+ .horizontal-workflow .flow-step-panel,.horizontal-workflow .flow-step-panel:not(:first-child){width:100%;min-height:0;margin:0;transform:none}.horizontal-workflow .workflow-scene{display:none}
+}
+
+/* The supplied banner fills the previously empty capital section. */
+.home-experience #capital-flow{isolation:isolate;overflow:clip}
+.home-experience #capital-flow:before{content:"";position:absolute;inset:-6%;z-index:-1;background:var(--ribbed-banner) 65% center/cover no-repeat;opacity:.48;mask-image:linear-gradient(90deg,#0004,#0009 48%,#000);-webkit-mask-image:linear-gradient(90deg,#0004,#0009 48%,#000);animation:capital-banner-drift 26s ease-in-out infinite alternate;pointer-events:none}
+.home-experience #capital-flow:after{content:"";position:absolute;inset:-8%;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 75% 28%,#c4e5ff26,transparent 46%),radial-gradient(ellipse at 22% 80%,#7099bc19,transparent 48%);animation:capital-light-drift 18s ease-in-out infinite alternate}
+.home-experience #capital-flow .flow-intro{position:relative;z-index:1}
+.header .header-ca{font-size:15px;font-weight:550;letter-spacing:.025em;line-height:1.35;color:#d5e8f6;padding:1px 6px}
+.card-brand-symbol{border-radius:0;box-shadow:none;object-fit:initial;overflow:visible;filter:drop-shadow(0 1px 1px #0e21324d)}
+@keyframes capital-banner-drift{0%{transform:translate3d(-12px,-5px,0) scale(1.03)}100%{transform:translate3d(15px,8px,0) scale(1.065)}}
+@keyframes capital-light-drift{0%{transform:translate3d(-24px,10px,0);opacity:.5}100%{transform:translate3d(24px,-10px,0);opacity:1}}
+@media(max-width:760px){.header .header-ca{font-size:12px;top:-26px}.header-nav-stack:has(nav.mobile-open) .header-ca{padding-bottom:22px}.home-experience #capital-flow:before{opacity:.34;mask-image:linear-gradient(180deg,#0005,#000);-webkit-mask-image:linear-gradient(180deg,#0005,#000)}}
+@media(prefers-reduced-motion:reduce){.home-experience #capital-flow:before,.home-experience #capital-flow:after{animation:none;transform:none}}

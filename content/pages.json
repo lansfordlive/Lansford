@@ -1,0 +1,82 @@
+{
+  "/": {
+    "title": "A new purpose for your yield",
+    "description": "Compare USDG vaults on Robinhood Chain, understand the differences, and plan an AI budget funded by realized yield."
+  },
+  "/vaults": {
+    "title": "Vaults",
+    "description": "Compare USDG vaults by rate, fees, collateral and how much can be withdrawn now. Live data from Morpho."
+  },
+  "/vaults/lend": {
+    "title": "Borrow and supply",
+    "description": "Review lending markets directly on Morpho. Lansford does not execute borrowing."
+  },
+  "/studio": {
+    "title": "AI Studio",
+    "description": "Chat, images, video, voice and 3D paid from one service-credit balance. Each one shows if it is open."
+  },
+  "/agents": {
+    "title": "Agent Cards",
+    "description": "Give each agent its own key, a daily limit and an optional total budget."
+  },
+  "/compute": {
+    "title": "Compute",
+    "description": "Browse current GPU offers and set a maximum charge before a session starts."
+  },
+  "/developers": {
+    "title": "Developers",
+    "description": "API guide: agent keys, chat requests, idempotency, limits and errors."
+  },
+  "/updates": {
+    "title": "Updates",
+    "description": "What changed in each Lansford release."
+  },
+  "/app": {
+    "title": "My account",
+    "description": "Your balance, position, activity and outputs."
+  },
+  "/app/balance": {
+    "title": "Balance",
+    "description": "Service credits, top-ups and receipt recovery."
+  },
+  "/app/activity": {
+    "title": "Activity",
+    "description": "Where credits came from and what they paid for."
+  },
+  "/app/outputs": {
+    "title": "Outputs",
+    "description": "Your private generated images."
+  },
+  "/proof": {
+    "title": "Proof and limits",
+    "description": "Each Lansford claim, the evidence you can open, and what it does not prove."
+  },
+  "/status": {
+    "title": "Status",
+    "description": "Which Lansford features are live, limited, or planned."
+  },
+  "/token": {
+    "title": "$LANS",
+    "description": "The official $LANS contract address on Robinhood Chain. Check it here before you trust any token called Lansford."
+  },
+  "/privacy": {
+    "title": "Privacy",
+    "description": "What Lansford stores, what reaches providers, and what you can delete."
+  },
+  "/terms": {
+    "title": "Terms",
+    "description": "Service scope, vault risk, credits and responsibilities."
+  },
+  "/changelog": {
+    "title": "Changelog",
+    "description": "Full release notes for every Lansford version."
+  },
+  "/roadmap": {
+    "title": "Roadmap",
+    "description": "What is live, what is built but not active, and what is not built."
+  },
+  "/help": {
+    "title": "Help",
+    "description": "Wallet sign-in, adding Robinhood Chain, funding recovery and compute sessions."
+  }
+}

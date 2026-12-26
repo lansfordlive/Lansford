@@ -1,0 +1,139 @@
+{
+  "project": "lansford",
+  "version": "1.9.0",
+  "features": [
+    {
+      "id": "vaults",
+      "name": "Vault comparison",
+      "status": "Live",
+      "built": true,
+      "condition": "Rates, fees, collateral and withdrawal liquidity are read from the public Morpho API.",
+      "evidence": "/api/vaults"
+    },
+    {
+      "id": "accounts",
+      "name": "Wallet sign-in",
+      "status": "Beta",
+      "built": true,
+      "condition": "Sign a message to open a workspace. No transaction is involved.",
+      "evidence": "/api/stats"
+    },
+    {
+      "id": "explain",
+      "name": "AI vault explanation",
+      "status": "Planned",
+      "built": true,
+      "condition": "Opens after the operator reviews test answers and sets a daily budget. The calculated breakdown already works.",
+      "evidence": "/api/readiness",
+      "whenOpen": "Sign in, compare up to three vaults and ask for an explanation. Paid by Lansford, with a daily limit. Not advice."
+    },
+    {
+      "id": "yield",
+      "name": "Yield to credits",
+      "status": "Planned",
+      "built": true,
+      "condition": "Opens after a small real deposit, conversion and withdrawal. The contracts are not audited.",
+      "evidence": "/proof",
+      "whenOpen": "Deposit into one USDG vault and convert its yield into credits. Principal stays in the vault and carries its risks. The contracts are not audited."
+    },
+    {
+      "id": "payments",
+      "name": "Direct funding",
+      "status": "Planned",
+      "built": true,
+      "condition": "Opens after the payment contract is reviewed, deployed and tested with a small USDG payment.",
+      "evidence": "/proof",
+      "whenOpen": "Add credits with USDG from your wallet."
+    },
+    {
+      "id": "chat",
+      "name": "AI chat and API",
+      "status": "Planned",
+      "built": true,
+      "condition": "Opens after a paid request has been checked from reservation to final charge.",
+      "evidence": "/api/readiness",
+      "whenOpen": "Pay per request from your credits, on the website or through the API."
+    },
+    {
+      "id": "images",
+      "name": "Image generation",
+      "status": "Planned",
+      "built": true,
+      "condition": "Opens after an image model and price are chosen and a paid output is checked.",
+      "evidence": "/api/readiness",
+      "whenOpen": "One fixed price per image, paid from your credits."
+    },
+    {
+      "id": "video",
+      "name": "Video generation",
+      "status": "Planned",
+      "built": true,
+      "condition": "Built. Opens after one real paid video has been made and checked.",
+      "evidence": "/api/readiness",
+      "whenOpen": "Six-second 1080p videos with sound, at one fixed price from your credits."
+    },
+    {
+      "id": "voice",
+      "name": "Voice generation",
+      "status": "Planned",
+      "built": true,
+      "condition": "Built. Opens after one real paid recording has been made and checked.",
+      "evidence": "/api/readiness",
+      "whenOpen": "Turn up to 1,000 characters into speech at one fixed price from your credits. English."
+    },
+    {
+      "id": "model3d",
+      "name": "3D generation",
+      "status": "Planned",
+      "built": true,
+      "condition": "Built. Opens after one real paid 3D model has been made and checked.",
+      "evidence": "/api/readiness",
+      "whenOpen": "Describe an object and get a textured GLB file at one fixed price from your credits."
+    },
+    {
+      "id": "agents",
+      "name": "Agent Cards",
+      "status": "Planned",
+      "built": true,
+      "condition": "Opens after limits, pause and revoke are checked with real credits.",
+      "evidence": "/api/readiness",
+      "whenOpen": "Separate keys with daily limits, pause and revoke."
+    },
+    {
+      "id": "compute",
+      "name": "Dedicated GPU sessions",
+      "status": "Planned",
+      "built": true,
+      "condition": "Current offers are visible. Renting opens after one real session has been billed from start to finish.",
+      "evidence": "/api/compute/offers",
+      "whenOpen": "Rent a GPU with a fixed maximum. The final bill settles a few hours after the session, then the rest returns."
+    },
+    {
+      "id": "lending",
+      "name": "Borrow & Supply",
+      "status": "Planned",
+      "built": false,
+      "condition": "Not built. Morpho is linked for market review.",
+      "evidence": "/vaults/lend"
+    }
+  ],
+  "brand": {
+    "x": "https://x.com/Lansfordlive",
+    "ticker": "LANS",
+    "contractStatus": "coming-soon",
+    "contractAddress": null,
+    "contact": "https://x.com/Lansfordlive",
+    "launchpad": {
+      "name": "Pons",
+      "url": "https://ponsfamily.com/launchpad/"
+    }
+  },
+  "chain": {
+    "name": "Robinhood Chain",
+    "explorer": "https://robinhoodchain.blockscout.com"
+  },
+  "proof": {
+    "yieldConversion": "0xee0affe248b5714ca0ba1ca7566e2b621ad097237477a980f662760d2dcec159",
+    "yieldWithdrawal": "0x721bce30b103a142506d01e306e2d77e23610b00237a51001ce2e4f8b48e4773"
+  }
+}
